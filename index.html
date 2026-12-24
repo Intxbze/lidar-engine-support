@@ -37,7 +37,7 @@ li { margin: .4rem 0; }
 <ul>
 <li><strong>Scans.</strong> 3D models, photos, depth data, measurements, notes, tags and thumbnails are saved in the app's storage on your device. The developer never receives them. If you back up your device to iCloud or a computer, that backup can include them.
 </li>
-<li><strong>Camera, LiDAR and motion.</strong> The app uses the camera, the LiDAR sensor and the motion sensors only while you scan, to build the 3D model. Nothing from them is sent anywhere.
+<li><strong>Camera, LiDAR and motion.</strong> The app uses the camera, the LiDAR sensor and the motion sensors only while you scan, to build the 3D model. Nothing from them is sent anywhere, except to the others when you scan together (see below).
 </li>
 <li><strong>Location.</strong> If you allow it, the app saves where each scan was made, inside that scan: the coordinates, how accurate they are, the altitude, the compass direction and, in some buildings, the floor. You can say no and the app still works. Location is never sent to the developer.
 </li>
@@ -48,6 +48,8 @@ li { margin: .4rem 0; }
 <h3>What leaves your device, and only when you choose</h3>
 <ul>
 <li><strong>Export and share.</strong> A scan leaves your device only when you export it, share it, print it or save it to Files. Exported files can include the scan's location and your Enterprise details (company, project, inspector name) if you added them. Check a file before you send it to someone.
+</li>
+<li><strong>Scanning together.</strong> When you start or join a shared scan, your device talks directly to the others in it, over the local network or straight from device to device. While you scan, everyone in it gets the name you typed, Apple's tracking data (it holds where your device is in the room and what it recognizes places by), which surfaces you have covered and the tags you found. After you finish, the person who started it gets your part of the scan: the colored model, its notes, measurements, tags and recognized objects, and its name, date and length, but not its location on the map. The combined scan is a normal project on their device, which they can export and share. The connection is encrypted with the code from the starting phone, and nothing passes through a server.
 </li>
 <li><strong>Leaderboards.</strong> Your scan XP and benchmark results are not posted unless you turn on "Share my scores" on the Awards or benchmark page. It is off at first. While it is on, the app posts to two public leaderboards: a random ID the app makes up, your total scan XP, your device model, your benchmark scores with the measured speed of each part, and the date. No name and nothing you typed. They are sent again about every 6 hours, or when your XP changes, while you use those pages, so they stay on the boards. The leaderboards travel through ntfy.sh, a public message relay run by a third party. The relay deletes results after about 12 hours and can see your IP address, also when you only open one of those pages to load the leaderboards. Its own privacy terms apply to it. Copies can stay on the devices of people who loaded the leaderboards.
 </li>
@@ -81,7 +83,7 @@ li { margin: .4rem 0; }
 <li>No uploads of your scans to a server owned by the developer.
 </li></ul>
 <h3>Children</h3>
-<p>LiDAR Engine is not made for children under 13. It does not ask for names or other personal details.</p>
+<p>LiDAR Engine is not made for children under 13. The only personal detail it asks for is a name for the others in a shared scan, and any name will do.</p>
 <h3>Your choices</h3>
 <ul>
 <li>Delete any scan in the app; it is removed from your device.
