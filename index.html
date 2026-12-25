@@ -32,7 +32,7 @@ li { margin: .4rem 0; }
 <section id="privacy">
 <h2>Privacy Policy</h2>
 <p>Effective December 24, 2026</p>
-<p>LiDAR Engine is a 3D scanning app for iPhone and iPad. This policy explains what the app does with your information. The short version: your scans stay on your device, there is no account and no ad tracking. The developer learns how you use the app only if you choose to share usage reports, and your scan XP and benchmark scores are public only if you choose to share them.</p>
+<p>LiDAR Engine is a 3D scanning app for iPhone and iPad. This policy explains what the app does with your information. The short version: your scans stay on your device, there is no account, and you see an ad only if you choose to watch one for coins. The developer learns how you use the app only if you choose to share usage reports, and your scan XP and benchmark scores are public only if you choose to share them.</p>
 <h3>What stays on your device</h3>
 <ul>
 <li><strong>Scans.</strong> 3D models, photos, depth data, measurements, notes, tags and thumbnails are saved in the app's storage on your device. The developer never receives them. If you back up your device to iCloud or a computer, that backup can include them.
@@ -41,15 +41,26 @@ li { margin: .4rem 0; }
 </li>
 <li><strong>Location.</strong> If you allow it, the app saves where each scan was made, inside that scan: the coordinates, how accurate they are, the altitude, the compass direction and, in some buildings, the floor. You can say no and the app still works. Location is never sent to the developer.
 </li>
-<li><strong>Settings, levels and purchases on record.</strong> Your settings, scan level, XP and which items you own are stored on your device. Your settings are also part of a usage report, if you share those.
+<li><strong>Settings, levels and purchases on record.</strong> Your settings, scan level, XP, coins and which items you own are stored on your device. Your settings are also part of a usage report, if you share those.
 </li>
 <li><strong>On-device AI.</strong> Features that use Apple Intelligence run on your device. Your scans are not sent to an AI service.
 </li></ul>
 <h3>What leaves your device, and only when you choose</h3>
 <ul>
-<li><strong>Export and share.</strong> A scan leaves your device only when you export it, share it, print it or save it to Files. Exported files can include the scan's location and your Enterprise details (company, project, inspector name) if you added them. Check a file before you send it to someone.
+<li><strong>Export and share.</strong> A scan leaves your device only when you export it, share it, print it or save it to Files. Exported files can include your Enterprise details (company, project, inspector name) if you added them. They do not include where you were: the app takes the location out of the photos in Photos (ZIP). The one exception is in Developer Tools: the saved record of a scan (JSON) shows everything the app knows about it, also its location. Check a file before you send it to someone.
+</li>
+<li><strong>Share Scan.</strong> This makes one file that someone else can open in LiDAR Engine. It holds the scan as you see it in the app: the colored model with its photo texture, its name, date and length, how well each spot was measured, and its notes, measurements, tags and recognized objects. It leaves out where the scan was made and the name of its folder. A scan can show your home, so choose who gets it.
 </li>
 <li><strong>Scanning together.</strong> When you start or join a shared scan, your device talks directly to the others in it, over the local network or straight from device to device. While you scan, everyone in it gets the name you typed, Apple's tracking data (it holds where your device is in the room and what it recognizes places by), which surfaces you have covered and the tags you found. After you finish, the person who started it gets your part of the scan: the colored model, its notes, measurements, tags and recognized objects, and its name, date and length, but not its location on the map. The combined scan is a normal project on their device, which they can export and share. The connection is encrypted with the code from the starting phone, and nothing passes through a server.
+</li>
+<li><strong>Ads for coins.</strong> In versions of the app that offer coins, you can tap "Watch an ad" in the Store to earn some. Nothing goes to Google before your first tap. From then on, until you close the app, Google's ad service (AdMob) runs in it and receives your IP address, which shows roughly where you are, your device model, system version and other technical details of your device, an ID Google uses for this app, which ads you saw and tapped, and how well its own code ran, including crashes in it.
+<ul>
+<li>What Google does not get from the app: scans, photos, depth data, your exact location, your name, anything you type, and Apple's advertising ID. The app never asks to track you across other apps and websites.
+</li>
+<li>What it is used for: showing the ad, not showing the same one too often, counting it, stopping fraud and finding errors in Google's service. The app asks Google for ads that are not based on you or your interests. They can still fit this app and the area you are in. The companies whose ads are shown can also learn that their ad was seen. Google's privacy policy applies to what it receives: policies.google.com/privacy.
+</li>
+<li>In some countries, such as those of the European Economic Area, Google's consent form comes up first. You can change that answer later with "Ad privacy choices" in the Store.
+</li></ul>
 </li>
 <li><strong>Leaderboards.</strong> Your scan XP and benchmark results are not posted unless you turn on "Share my scores" on the Awards or benchmark page. It is off at first. While it is on, the app posts to two public leaderboards: a random ID the app makes up, your total scan XP, your device model, your benchmark scores with the measured speed of each part, and the date. No name and nothing you typed. They are sent again about every 6 hours, or when your XP changes, while you use those pages, so they stay on the boards. The leaderboards travel through ntfy.sh, a public message relay run by a third party. The relay deletes results after about 12 hours and can see your IP address, also when you only open one of those pages to load the leaderboards. Its own privacy terms apply to it. Copies can stay on the devices of people who loaded the leaderboards.
 </li>
@@ -66,24 +77,41 @@ li { margin: .4rem 0; }
 <li>How long it is kept: until you turn usage reports off, or until the developer no longer needs it. Turning them off deletes the report on your device and in iCloud. If you are offline, it is deleted in iCloud the next time you open the app.
 </li></ul>
 </li>
-<li><strong>Feedback.</strong> Bug reports and feature requests are saved on your device and open as an email with what you wrote and basic device details. Nothing is sent until you tap Send in your mail app. The developer then sees your email address and uses it only to answer you.
+<li><strong>Feedback.</strong> Bug reports and feature requests go to the developer, who answers you in the app, under Feedback, My reports. Nothing is sent until you tap Send.
+<ul>
+<li>What is in it: what you write, in the report and under it, your name if you type one, your device model, the iOS and app version, and the camera format and lens aperture. No scans and no photos.
+</li>
+<li>What it is used for: finding out what is wrong, answering you and improving the app.
+</li>
+<li>Where it goes: to the app's storage in Apple's iCloud, which Apple runs for the developer. You need to be signed in to iCloud. iCloud marks the report with an ID for your Apple Account that works only in this app. It does not show the developer your name or email address. Only the developer and you can read your report and the answers.
+</li>
+<li>The list of fixes: when a problem is solved, the developer can publish a short text about it, which everyone with the app can read. The developer writes that text. It names the ticket number, but not you.
+</li>
+<li>How long it is kept: until you delete it under My reports, or until the developer no longer needs it. When you delete it, it is gone for the developer too.
+</li>
+<li>You can also send a report by email. The developer then sees your email address and uses it only to answer you.
+</li>
+<li>Once you have sent a report, the app looks for answers in iCloud each time you open it. When you open the Feedback page, it also asks iCloud whether your Apple Account belongs to a developer of the app. That does not tell the developer who you are.
+</li></ul>
 </li></ul>
 <h3>Apple services</h3>
 <ul>
+<li><strong>News.</strong> When you open the app, it asks the app's storage in Apple's iCloud for news from the developer, at most about once an hour. It sends nothing about you or your scans, and the developer does not see who asked.
+</li>
 <li><strong>Purchases.</strong> Payments go through Apple. The developer never sees your card or Apple Account details, only whether an item was bought.
 </li></ul>
 <h3>What the app does not do</h3>
 <ul>
 <li>No account and no sign-up.
 </li>
-<li>No advertising tracking and no selling of data.
+<li>No ads unless you tap to watch one, no tracking across other apps and websites, and no selling of data.
 </li>
-<li>No analytics or crash-reporting services from third parties, and no usage reports without your yes.
+<li>No analytics or crash-reporting services from third parties, apart from what Google's ad service measures about itself, and no usage reports without your yes.
 </li>
 <li>No uploads of your scans to a server owned by the developer.
 </li></ul>
 <h3>Children</h3>
-<p>LiDAR Engine is not made for children under 13. The only personal detail it asks for is a name for the others in a shared scan, and any name will do.</p>
+<p>LiDAR Engine is not made for children under 13. It never needs your real name: a shared scan asks for a name to show the others, feedback has a field for one that you can leave empty, and any name will do.</p>
 <h3>Your choices</h3>
 <ul>
 <li>Delete any scan in the app; it is removed from your device.
@@ -92,11 +120,15 @@ li { margin: .4rem 0; }
 </li>
 <li>Turn off "Share my scores" on the Awards or benchmark page at any time. The app stops sending your results, and the relay deletes the last ones after about 12 hours.
 </li>
+<li>Leave "Watch an ad" alone and nothing is sent to Google. Sound packs can be bought and themes unlock by scan level without ads.
+</li>
 <li>Turn off "Share usage reports" in Settings, System at any time. That takes back your consent and deletes your report. You can also read the whole report there.
+</li>
+<li>Delete feedback you sent under Feedback, My reports. That deletes the whole conversation, in iCloud too.
 </li>
 <li>To ask for something to be deleted, or to take back your consent, write to <a href="mailto:intxbze@gmail.com">intxbze@gmail.com</a>.
 </li>
-<li>Deleting the app removes everything it stored on your device. Copies in your device backups, files you exported and scores you shared are not removed. If you share usage reports, turn them off before you delete the app: after that, the last report stays in iCloud, and the developer cannot tell which one was yours.
+<li>Deleting the app removes everything it stored on your device. Copies in your device backups, files you exported, scores you shared and feedback you sent are not removed. Delete your feedback under My reports before you delete the app, or write to <a href="mailto:intxbze@gmail.com">intxbze@gmail.com</a> with the ticket number. If you share usage reports, turn them off before you delete the app: after that, the last report stays in iCloud, and the developer cannot tell which one was yours.
 </li></ul>
 <h3>Changes</h3>
 <p>If this policy changes, the new version will be in the app with a new date at the top. Big changes, such as a new kind of data being sent, will be shown in the app before they take effect.</p>
@@ -125,10 +157,14 @@ li { margin: .4rem 0; }
 </li>
 <li>Items bought can be restored on your other devices that use the same Apple Account with Restore Purchases.
 </li></ul>
+<h3>Coins</h3>
+<p>In versions of the app that offer coins, you earn them by watching ads in the Store and can trade them for sound packs and themes. Coins have no money value. They cannot be bought, sold, given to anyone else or paid out. Coins, and what you unlock with them, are kept only on your device: Restore Purchases does not bring them back if you delete the app or change devices. Prices in coins and the number of coins for an ad can change, and there may not always be an ad to show. Do not use scripts or other tricks to collect coins.</p>
 <h3>Leaderboards</h3>
 <p>The scan XP and benchmark leaderboards are public and show only made-up names, device models and numbers. Do not send them false results.</p>
 <h3>Usage reports</h3>
 <p>If you turn on "Share usage reports", the app sends the developer a report on how you use the app, how fast it runs and what goes wrong. The developer may use these reports to fix and improve the app. They never contain your scans. Sharing them is your choice: nothing in the app depends on it, there is no payment for it, and you can turn it off at any time in Settings, System. The Privacy Policy lists everything a report holds.</p>
+<h3>Feedback</h3>
+<p>Bug reports and feature requests go to the developer and are not shown to other people. The developer may use your ideas to improve the app, without payment. Do not send insults, threats, anything illegal or other people's private details. The developer can close a conversation, delete it and block its sender. A short text about a solved problem can appear on the public list of fixes; it is written by the developer.</p>
 <h3>Changes and availability</h3>
 <p>The app is provided as it is and as available. Features can change or end, and the leaderboards can go down. The developer will try to keep the app working but does not promise it will be free of errors or always available.</p>
 <h3>Limits on liability</h3>
